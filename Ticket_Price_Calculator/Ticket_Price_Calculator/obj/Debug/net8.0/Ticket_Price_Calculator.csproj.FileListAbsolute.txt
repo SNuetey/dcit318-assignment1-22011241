@@ -1,0 +1,14 @@
+C:\Users\USER\source\repos\Ticket_Price_Calculator\Ticket_Price_Calculator\obj\Debug\net8.0\Ticket_Price_Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\Ticket_Price_Calculator\Ticket_Price_Calculator\obj\Debug\net8.0\Ticket_Price_Calculator.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\Ticket_Price_Calculator\Ticket_Price_Calculator\obj\Debug\net8.0\Ticket_Price_Calculator.AssemblyInfo.cs
+C:\Users\USER\source\repos\Ticket_Price_Calculator\Ticket_Price_Calculator\obj\Debug\net8.0\Ticket_Price_Calculator.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Ticket_Price_Calculator\Ticket_Price_Calculator\bin\Debug\net8.0\Ticket_Price_Calculator.exe
+C:\Users\USER\source\repos\Ticket_Price_Calculator\Ticket_Price_Calculator\bin\Debug\net8.0\Ticket_Price_Calculator.deps.json
+C:\Users\USER\source\repos\Ticket_Price_Calculator\Ticket_Price_Calculator\bin\Debug\net8.0\Ticket_Price_Calculator.runtimeconfig.json
+C:\Users\USER\source\repos\Ticket_Price_Calculator\Ticket_Price_Calculator\bin\Debug\net8.0\Ticket_Price_Calculator.dll
+C:\Users\USER\source\repos\Ticket_Price_Calculator\Ticket_Price_Calculator\bin\Debug\net8.0\Ticket_Price_Calculator.pdb
+C:\Users\USER\source\repos\Ticket_Price_Calculator\Ticket_Price_Calculator\obj\Debug\net8.0\Ticket_Price_Calculator.dll
+C:\Users\USER\source\repos\Ticket_Price_Calculator\Ticket_Price_Calculator\obj\Debug\net8.0\refint\Ticket_Price_Calculator.dll
+C:\Users\USER\source\repos\Ticket_Price_Calculator\Ticket_Price_Calculator\obj\Debug\net8.0\Ticket_Price_Calculator.pdb
+C:\Users\USER\source\repos\Ticket_Price_Calculator\Ticket_Price_Calculator\obj\Debug\net8.0\Ticket_Price_Calculator.genruntimeconfig.cache
+C:\Users\USER\source\repos\Ticket_Price_Calculator\Ticket_Price_Calculator\obj\Debug\net8.0\ref\Ticket_Price_Calculator.dll

@@ -1,0 +1,14 @@
+C:\Users\USER\source\repos\Grade_Calculator\Grade_Calculator\bin\Debug\net8.0\Grade_Calculator.exe
+C:\Users\USER\source\repos\Grade_Calculator\Grade_Calculator\bin\Debug\net8.0\Grade_Calculator.deps.json
+C:\Users\USER\source\repos\Grade_Calculator\Grade_Calculator\bin\Debug\net8.0\Grade_Calculator.runtimeconfig.json
+C:\Users\USER\source\repos\Grade_Calculator\Grade_Calculator\bin\Debug\net8.0\Grade_Calculator.dll
+C:\Users\USER\source\repos\Grade_Calculator\Grade_Calculator\bin\Debug\net8.0\Grade_Calculator.pdb
+C:\Users\USER\source\repos\Grade_Calculator\Grade_Calculator\obj\Debug\net8.0\Grade_Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\Grade_Calculator\Grade_Calculator\obj\Debug\net8.0\Grade_Calculator.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\Grade_Calculator\Grade_Calculator\obj\Debug\net8.0\Grade_Calculator.AssemblyInfo.cs
+C:\Users\USER\source\repos\Grade_Calculator\Grade_Calculator\obj\Debug\net8.0\Grade_Calculator.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Grade_Calculator\Grade_Calculator\obj\Debug\net8.0\Grade_Calculator.dll
+C:\Users\USER\source\repos\Grade_Calculator\Grade_Calculator\obj\Debug\net8.0\refint\Grade_Calculator.dll
+C:\Users\USER\source\repos\Grade_Calculator\Grade_Calculator\obj\Debug\net8.0\Grade_Calculator.pdb
+C:\Users\USER\source\repos\Grade_Calculator\Grade_Calculator\obj\Debug\net8.0\Grade_Calculator.genruntimeconfig.cache
+C:\Users\USER\source\repos\Grade_Calculator\Grade_Calculator\obj\Debug\net8.0\ref\Grade_Calculator.dll
